@@ -1,0 +1,12 @@
+{
+  "outputDirectory": "frontend",
+  "functions": {
+    "api/index.py": {
+      "includeFiles": "{database/**,frontend/index.html}"
+    }
+  },
+  "rewrites": [
+    { "source": "/api/(.*)", "destination": "/api/index" },
+    { "source": "/((?!css/|js/|assets/).*)", "destination": "/index.html" }
+  ]
+}
